@@ -31,7 +31,7 @@ public class ProductService {
     public Product createProduct(
             ProductRequest request,
             List<MultipartFile> files,
-            UUID ownerId) throws IOException {
+            int ownerId) throws IOException {
 
         Product product = new Product();
 
@@ -154,7 +154,7 @@ public class ProductService {
     }
 
     @Transactional(readOnly = true)
-    public List<ProductResponse> getProductsByOwnerId(UUID ownerId) {
+    public List<ProductResponse> getProductsByOwnerId(int ownerId) {
 
         List<Product> products = productRepository.findByOwnerId(ownerId);
 

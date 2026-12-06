@@ -18,7 +18,7 @@ public interface ProductRepository
     List<Product> findAllWithImages();
 
     @EntityGraph(attributePaths = "images")
-    List<Product> findByOwnerId(UUID ownerId);
+    List<Product> findByOwnerId(int ownerId);
 
     @EntityGraph(attributePaths = "images")
     @Query("SELECT DISTINCT p FROM Product p WHERE p.category = :category")

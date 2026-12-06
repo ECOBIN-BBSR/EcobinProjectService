@@ -36,8 +36,8 @@ public class ProductController {
 
     ) throws IOException {
 
-        // Replace with authenticated JWT user ID
-        UUID ownerId = UUID.fromString("550e8400-e29b-41d4-a716-446655440000");
+        // Placeholder for authenticated JWT user ID
+        int ownerId = 1;
 
         Product product = productService.createProduct(
                 request,
@@ -79,7 +79,7 @@ public class ProductController {
 
     @GetMapping("/user/{userId}")
     public ResponseEntity<List<ProductResponse>> getProductsByUser(
-            @PathVariable UUID userId) {
+            @PathVariable int userId) {
 
         return ResponseEntity.ok(
                 productService.getProductsByOwnerId(userId)

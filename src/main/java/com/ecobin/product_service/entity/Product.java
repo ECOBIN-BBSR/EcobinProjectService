@@ -40,7 +40,7 @@ public class Product {
 
     private Integer quantity;
 
-    private UUID ownerId;
+    private int ownerId;
 
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
