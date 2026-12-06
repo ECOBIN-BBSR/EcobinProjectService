@@ -137,6 +137,7 @@ public class ProductService {
                 product.getModel(),
                 product.getCondition(),
                 product.getQuantity(),
+                product.getOwnerId(),
                 product.getStatus(),
                 imageUrls,
                 product.getCreatedAt()

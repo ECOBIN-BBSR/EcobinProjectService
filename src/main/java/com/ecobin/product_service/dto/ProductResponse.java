@@ -15,6 +15,7 @@ public record ProductResponse(
         String model,
         String condition,
         Integer quantity,
+        Integer ownerId,
         ProductStatus status,
         List<String> imageUrls,
         LocalDateTime createdAt
