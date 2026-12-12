@@ -44,6 +44,7 @@ public class ProductService {
         product.setQuantity(request.quantity());
         product.setOwnerId(ownerId);
         product.setStatus(ProductStatus.AVAILABLE);
+        product.setBidDeadline(request.bidDeadline());
 
         // Save first to obtain the product ID
         product = productRepository.save(product);
@@ -140,7 +141,8 @@ public class ProductService {
                 product.getOwnerId(),
                 product.getStatus(),
                 imageUrls,
-                product.getCreatedAt()
+                product.getCreatedAt(),
+                product.getBidDeadline()
         );
     }
 

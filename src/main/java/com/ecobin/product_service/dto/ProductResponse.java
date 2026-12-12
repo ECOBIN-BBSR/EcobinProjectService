@@ -18,6 +18,7 @@ public record ProductResponse(
         Integer ownerId,
         ProductStatus status,
         List<String> imageUrls,
-        LocalDateTime createdAt
+        LocalDateTime createdAt,
+        LocalDateTime bidDeadline
 
 ) {}

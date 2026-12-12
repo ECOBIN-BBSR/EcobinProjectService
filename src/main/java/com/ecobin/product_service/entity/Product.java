@@ -50,6 +50,8 @@ public class Product {
 
     private LocalDateTime updatedAt;
 
+    private LocalDateTime bidDeadline;
+
     @OneToMany(
             mappedBy = "product",
             cascade = CascadeType.ALL,
